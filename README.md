@@ -58,3 +58,17 @@ guardai-devsecops/
 ├── tests/         # Testes automatizados de validação de segurança
 └── docs/          # Glossário e guias de integração
 ```
+
+## 📸 Evidências e Demonstração
+
+Registros do **GuardAI** rodando no Hermes (via terminal do VS Code) durante a validação de segurança do arquivo `app.py`:
+
+### 1. Análise Estática e Validação de SQL Injection
+![Análise estática confirmando mitigação de SQL Injection](docs/images/evidencia-01-analise-estatica.png)
+
+### 2. Avaliação pela Tríade CIA e Severidade
+![Avaliação de impacto CIA e severidade](docs/images/evidencia-02-triade-cia.png)
+
+### 3. Recomendações de Mitigação e Alerta de Backup
+![Recomendações técnicas e alerta sobre senhas expostas](docs/images/evidencia-03-recomendacoes.png)
+
